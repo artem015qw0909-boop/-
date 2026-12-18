@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#131922"/>
+      <stop offset="100%" stop-color="#090d14"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <!-- Highway stripes -->
+  <path d="M96 420 L216 250 L296 250 L416 420 Z" fill="#1e293b"/>
+  <rect x="248" y="275" width="16" height="40" rx="4" fill="#fbbf24"/>
+  <rect x="245" y="340" width="22" height="55" rx="4" fill="#fbbf24"/>
+  <!-- Truck silhouette front cab -->
+  <rect x="148" y="122" width="216" height="168" rx="26" fill="url(#amber)"/>
+  <rect x="170" y="148" width="172" height="64" rx="12" fill="#0f172a"/>
+  <!-- Grille -->
+  <rect x="188" y="226" width="136" height="44" rx="8" fill="#1e293b"/>
+  <line x1="196" y1="238" x2="316" y2="238" stroke="#94a3b8" stroke-width="4"/>
+  <line x1="196" y1="250" x2="316" y2="250" stroke="#94a3b8" stroke-width="4"/>
+  <line x1="196" y1="262" x2="316" y2="262" stroke="#94a3b8" stroke-width="4"/>
+  <!-- Headlights -->
+  <circle cx="170" cy="250" r="12" fill="#fef08a"/>
+  <circle cx="342" cy="250" r="12" fill="#fef08a"/>
+  <!-- Wheels -->
+  <rect x="136" y="264" width="34" height="46" rx="8" fill="#020617"/>
+  <rect x="342" y="264" width="34" height="46" rx="8" fill="#020617"/>
+</svg>
